@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Freshly — homemade food, made with care and delivered fresh." />
+  <title>Freshly | Homemade Food, Made with Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement">Fresh, homemade meals from kitchens near you <span>•</span> Free delivery on your first order</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Freshly home"><span class="brand-mark">f.</span><span>freshly<span class="brand-dot">.</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="active" href="#discover">Discover</a><a href="#how-it-works">How it works</a><a href="#popular">Popular meals</a>
+    </nav>
+    <div class="header-actions">
+      <button class="location-pill" aria-label="Delivery location"><span>⌖</span><span><small>Delivering to</small><b>Chennai, Tamil Nadu</b></span><span class="chevron">⌄</span></button>
+      <button class="cart-button" id="open-cart" aria-label="Open shopping cart">Bag <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="discover">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> GOOD FOOD. GOOD MOOD.</div>
+        <h1>Homemade goodness,<br><em>delivered fresh.</em></h1>
+        <p>Discover comforting, home-cooked meals made by local home chefs. Real ingredients, familiar flavours, and a little extra love in every bite.</p>
+        <div class="hero-buttons"><a class="primary-button" href="#popular">Explore meals <span>↗</span></a><a class="text-button" href="#how-it-works">How Freshly works <span>→</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><span>👩🏽</span><span>👨🏽</span><span>👩🏻</span></div><div><b>Loved by food lovers</b><small>Fresh meals, made with care.</small></div><div class="proof-rating">★★★★★ <small>4.9/5</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1100&q=85" alt="A freshly prepared Indian meal served in a bowl"></div>
+        <div class="photo-sticker sticker-top"><span>✦</span> Made with love</div>
+        <div class="photo-sticker sticker-bottom"><span class="sticker-icon">♡</span><span><b>Freshly cooked</b><small>Just like home</small></span></div>
+        <div class="hero-spark">✳</div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Freshly benefits">
+      <div><span>✿</span><b>Home-chef made</b><small>Cooked with care</small></div>
+      <div><span>⌁</span><b>Fresh ingredients</b><small>Every single day</small></div>
+      <div><span>♡</span><b>Local flavours</b><small>Close to your home</small></div>
+      <div><span>◷</span><b>Easy ordering</b><small>At your convenience</small></div>
+    </section>
+
+    <section class="section popular-section" id="popular">
+      <div class="section-heading"><div><div class="eyebrow">A TASTE OF HOME</div><h2>What sounds good <em>today?</em></h2><p>Good food is never far away. Find your new favourite.</p></div><a class="view-all" href="#menu">View all meals <span>↗</span></a></div>
+      <div class="category-row" id="category-row">
+        <button class="category active" data-category="All"><span>✦</span> All meals</button>
+        <button class="category" data-category="South Indian"><span>🥘</span> South Indian</button>
+        <button class="category" data-category="North Indian"><span>🍛</span> North Indian</button>
+        <button class="category" data-category="Healthy"><span>🥗</span> Healthy</button>
+        <button class="category" data-category="Snacks"><span>🥟</span> Snacks</button>
+      </div>
+      <div class="menu-toolbar" id="menu"><div><b>Popular near you</b><span class="result-count" id="result-count">6 meals</span></div><label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="Search dishes..." aria-label="Search dishes"></label></div>
+      <div class="food-grid" id="food-grid">
+        <article class="food-card" data-category="South Indian" data-name="Homestyle mini meals">
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" alt="Homestyle vegetarian meal"><span class="food-tag">Bestseller</span><button class="save-button" aria-label="Save Homestyle mini meals">♡</button></div>
+          <div class="food-info"><div class="chef-line"><span>By Lakshmi's Kitchen</span><span class="rating">★ 4.9</span></div><h3>Homestyle mini meals</h3><p>Comforting everyday South Indian meal</p><div class="food-bottom"><b>₹149</b><button class="add-button" data-name="Homestyle mini meals" data-price="149">Add <span>+</span></button></div></div>
+        </article>
+        <article class="food-card" data-category="South Indian" data-name="Idli sambar combo">
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=700&q=80" alt="South Indian idli and sambar"><span class="food-tag">Fresh pick</span><button class="save-button" aria-label="Save Idli sambar combo">♡</button></div>
+          <div class="food-info"><div class="chef-line"><span>By Amma's Breakfast</span><span class="rating">★ 4.8</span></div><h3>Idli sambar combo</h3><p>Soft idlis with homemade sambar</p><div class="food-bottom"><b>₹89</b><button class="add-button" data-name="Idli sambar combo" data-price="89">Add <span>+</span></button></div></div>
+        </article>
+        <article class="food-card" data-category="North Indian" data-name="Paneer butter masala">
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80" alt="Paneer butter masala"><button class="save-button" aria-label="Save Paneer butter masala">♡</button></div>
+          <div class="food-info"><div class="chef-line"><span>By Spice & Soul</span><span class="rating">★ 4.9</span></div><h3>Paneer butter masala</h3><p>Rich, creamy and full of flavour</p><div class="food-bottom"><b>₹179</b><button class="add-button" data-name="Paneer butter masala" data-price="179">Add <span>+</span></button></div></div>
+        </article>
+        <article class="food-card" data-category="Healthy" data-name="Garden fresh salad bowl">
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Fresh salad bowl"><span class="food-tag green-tag">Wholesome</span><button class="save-button" aria-label="Save Garden fresh salad bowl">♡</button></div>
+          <div class="food-info"><div class="chef-line"><span>By Green Spoon</span><span class="rating">★ 4.7</span></div><h3>Garden fresh salad bowl</h3><p>Crisp greens, fresh and colourful</p><div class="food-bottom"><b>₹159</b><button class="add-button" data-name="Garden fresh salad bowl" data-price="159">Add <span>+</span></button></div></div>
+        </article>
+        <article class="food-card" data-category="South Indian" data-name="Chettinad lemon rice">
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=80" alt="Indian rice meal"><button class="save-button" aria-label="Save Chettinad lemon rice">♡</button></div>
+          <div class="food-info"><div class="chef-line"><span>By Madras Home Table</span><span class="rating">★ 4.8</span></div><h3>Chettinad lemon rice</h3><p>Bright, tangy and freshly prepared</p><div class="food-bottom"><b>₹119</b><button class="add-button" data-name="Chettinad lemon rice" data-price="119">Add <span>+</span></button></div></div>
+        </article>
+        <article class="food-card" data-category="Snacks" data-name="Evening snack platter">
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80" alt="Indian savoury snacks"><span class="food-tag">Chef's pick</span><button class="save-button" aria-label="Save Evening snack platter">♡</button></div>
+          <div class="food-info"><div class="chef-line"><span>By The Snack Amma</span><span class="rating">★ 4.8</span></div><h3>Evening snack platter</h3><p>Little bites for a happy evening</p><div class="food-bottom"><b>₹99</b><button class="add-button" data-name="Evening snack platter" data-price="99">Add <span>+</span></button></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No meals found. Try another search or category.</p>
+    </section>
+
+    <section class="how-section" id="how-it-works"><div class="how-intro"><div class="eyebrow">SIMPLE AS THAT</div><h2>Your next favourite meal is <em>three steps away.</em></h2><p>From a local home kitchen to your table, Freshly makes discovering homemade food feel effortless.</p></div><div class="steps"><div class="step"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Find your flavour</h3><p>Explore meals and discover talented home chefs around you.</p></div><div class="step"><span class="step-number">02</span><div class="step-icon">♡</div><h3>Pick what you love</h3><p>Choose your meal, add it to your bag and place your order.</p></div><div class="step"><span class="step-number">03</span><div class="step-icon">⌂</div><h3>Enjoy the goodness</h3><p>Get freshly prepared food delivered right to your doorstep.</p></div></div></section>
+
+    <section class="cta-section"><div><span class="cta-spark">✳</span><div class="eyebrow">A LITTLE MORE LOVE ON YOUR PLATE</div><h2>Good food brings<br>us <em>together.</em></h2><p>Find the comfort of home, one delicious meal at a time.</p></div><a class="primary-button light-button" href="#popular">Find your meal <span>↗</span></a></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">f.</span><span>freshly<span class="brand-dot">.</span></span></a><p>Homemade goodness, delivered fresh.</p><span class="copyright">© 2026 Freshly. Concept project for UI/UX portfolio.</span></footer>
+
+  <div class="cart-overlay" id="cart-overlay" hidden>
+    <aside class="cart-panel" aria-label="Shopping bag">
+      <div class="cart-head"><div><span class="eyebrow">YOUR ORDER</span><h2>Your bag <span id="cart-title-count">(0)</span></h2></div><button id="close-cart" class="close-button" aria-label="Close cart">×</button></div>
+      <div id="cart-items" class="cart-items"><p class="cart-empty">Your bag is waiting for something delicious. ♡</p></div>
+      <div class="cart-total"><span>Subtotal</span><b id="cart-total">₹0</b></div>
+      <button class="checkout-button" id="checkout-button">Continue to checkout <span>→</span></button>
+      <p class="cart-note">Demo experience · No payment will be collected</p>
+    </aside>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
